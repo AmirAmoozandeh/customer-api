@@ -1,0 +1,13 @@
+### 1. Kunden anlegen (immer zuerst!)
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{
+  "firstName": "Peter",
+  "lastName":  "Lustig",
+  "email":     "peter@lustig.de"
+}
+
+### 2. Alle Kunden anzeigen (jetzt mit Daten!)
+GET http://localhost:8080/api/customers
+Accept: application/json

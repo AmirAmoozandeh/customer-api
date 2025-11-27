@@ -1,0 +1,19 @@
+### Alle Kunden abrufen
+GET http://localhost:8080/api/customers
+Accept: application/json
+
+### Einzelnen Kunden per ID
+GET http://localhost:8080/api/customers/1
+
+### Neuen Kunden anlegen
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{
+  "firstName": "Amir",
+  "lastName": "Amoozandeh",
+  "email": "amoozandeh.ar@gmail.com"
+}
+
+### Kunden löschen
+DELETE http://localhost:8080/api/customers/1
